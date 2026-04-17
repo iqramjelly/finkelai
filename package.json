@@ -1,0 +1,21 @@
+{
+  "name": "workspace",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "generate:presentation": "node scripts/generate-presentation.mjs",
+    "prebuild": "npm run generate:presentation",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@sveltejs/vite-plugin-svelte": "^7.0.0",
+    "svelte": "^5.55.1",
+    "vite": "^8.0.4"
+  },
+  "dependencies": {
+    "pdf-lib": "^1.17.1"
+  }
+}
